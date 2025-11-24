@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup Nanzy</title>
+
+    <style>
+        body {
+            background-color: white;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #f2f2f2;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #dcdcdc;
+        }
+
+        header h1 {
+            font-family: "Brush Script MT", cursive;
+            color: #66b3ff; /* azul claro */
+            font-size: 60px;
+            margin: 0;
+        }
+
+        /* Barra de navegación */
+        nav {
+            background-color: #ffffff;
+            border-bottom: 1px solid #dcdcdc;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #66b3ff;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+            font-family: Arial;
+        }
+
+        nav a:hover {
+            color: #3399ff;
+        }
+
+        /* Secciones */
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .titulo-seccion {
+            font-size: 35px;
+            color: #66b3ff;
+            font-family: "Brush Script MT", cursive;
+            margin-bottom: 20px;
+        }
+
+        .productos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .producto {
+            border: 1px solid #dcdcdc;
+            border-radius: 10px;
+            padding: 15px;
+            width: 250px;
+            background-color: #fafafa;
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .producto h3 {
+            color: #66b3ff;
+            font-family: "Brush Script MT", cursive;
+            font-size: 28px;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #f2f2f2;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+            border-top: 2px solid #dcdcdc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Makeup Nanzy</h1>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio">
+        <h2 class="titulo-seccion">Bienvenida a Makeup Nanzy</h2>
+        <p>Encuentra los productos de maquillaje más reconocidos, con la mejor calidad y estilo.</p>
+    </section>
+
+    <!-- Sección Productos -->
+    <section id="productos">
+        <h2 class="titulo-seccion">Productos Destacados</h2>
+
+        <div class="productos">
+
+            <div class="producto">
+                <img src="https://via.placeholder.com/250" alt="Base de maquillaje">
+                <h3>Base Fenty Beauty</h3>
+                <p>Acabado suave, cobertura perfecta y larga duración.</p>
+            </div>
+
+            <div class="producto">
+                <img src="https://via.placeholder.com/250" alt="Labial">
+                <h3>Labial MAC</h3>
+                <p>Color intenso y fórmula hidratante.</p>
+            </div>
+
+            <div class="producto">
+                <img src="https://via.placeholder.com/250" alt="Paleta de sombras">
+                <h3>Paleta Huda Beauty</h3>
+                <p>Sombras pigmentadas y tonos vibrantes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección Categorías -->
+    <section id="categorias">
+        <h2 class="titulo-seccion">Categorías</h2>
+        <p>Explora nuestras categorías:</p>
+        <ul style="list-style:none; padding:0; font-size:20px;">
+            <li>💄 Labiales</li>
+            <li>🎨 Sombras de ojos</li>
+            <li>🧴 Bases y correctores</li>
+            <li>🖌 Brochas y accesorios</li>
+        </ul>
+    </section>
+
+    <!-- Sección Ofertas -->
+    <section id="ofertas">
+        <h2 class="titulo-seccion">Ofertas Especiales</h2>
+        <p>Aprovecha descuentos exclusivos en tus marcas favoritas.</p>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2 class="titulo-seccion">Contáctanos</h2>
+        <p>Correo: makeupnanzy@gmail.com</p>
+        <p>Instagram: @makeupnanzy</p>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Makeup Nanzy – Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
